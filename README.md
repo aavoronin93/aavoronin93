@@ -8,7 +8,7 @@
 {
   "role": "Software Engineer / Tech Lead / Architect",
   "focus": "Distributed & Decentralized Systems",
-  "current_status": "Career Break",
+  "current_status": "R&D & PhD Research",
   "superpowers": [
     "Multi-paradigm Software Engineer (OOP/DOP/FP/FRP)",
     "Architecture auditor (ATAM/TARA/PBAM)",
@@ -100,6 +100,7 @@ timeline
 ```
 
 ### 🏆 `career_highlights`
-- **Federal-Scale B2G/G2G:** Assumed full technical ownership of the SMEV 3 Integration Gateway, passing stringent FSTEC/FSB security certifications and earning a Ministerial Letter of Gratitude.
+- **Federal-Scale B2G/G2G:** Assumed full technical ownership of the SMEV 3 Integration Gateway, passing stringent ФСТЭК/ФСБ security certifications and earning a Ministerial Letter of Gratitude.
 - **Voice AI:** Architected an AI Call Center (Voice-to-Voice) on a reactive JVM infrastructure, completely replacing an outsourced call center.
-- **Enterprise Legacy:** Decomposed massive (~330k LOC, ~500+ DB tables) distributed monoliths using Debezium CDC and Anti-Corruption Layers (ACL).
+- **Enterprise Legacy:** Decomposed massive (~330k LOC, ~500+ DB tables) distributed monoliths using Debezium CDC and Anti-Corruption Layers.
+- **Open Source (Spring Framework):** Fixed WebFlux/Reactor Netty WebSocket frame payload regression ([PR #36370](https://github.com/spring-projects/spring-framework/pull/36370), merged into Spring Framework v7.0.6).
