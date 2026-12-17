@@ -7,7 +7,7 @@
 ```json
 {
   "role": "Software Engineer / Tech Lead / Architect",
-  "focus": "Distributed & Decentralized Systems",
+  "focus": "Distributed & Decentralized Systems / Real-Time HCI",
   "current_status": "R&D & PhD Research",
   "superpowers": [
     "Multi-paradigm Software Engineer (OOP/DOP/FP/FRP)",
@@ -95,11 +95,12 @@ timeline
                 : Decomposed FSM monolith (330k LOC, 500+ DB tables)
                 : Architected reactive Voice AI solutions for customer service
  2026 - Present : Applied Research
-                : Systems Researcher
-                : Distributed & Decentralized Systems
+                : Systems Researcher & R&D Engineer
+                : Distributed & Decentralized Systems / Real-Time HCI
 ```
 
 ### 🏆 `career_highlights`
+- **Patented HCI Architecture ([RU 2 875 940 C1](https://www1.fips.ru/registers-doc-view/fips_servlet?DB=RUPAT&DocNumber=2875940&TypeFile=html)):** Invented and built a hardware-software spatial-kinesthetic input system that eliminates the *Midas Touch* problem at the L0 hardware level.
 - **Federal-Scale B2G/G2G:** Assumed full technical ownership of the SMEV 3 Integration Gateway, passing stringent ФСТЭК/ФСБ security certifications and earning a Ministerial Letter of Gratitude.
 - **Voice AI:** Architected an AI Call Center (Voice-to-Voice) on a reactive JVM infrastructure, completely replacing an outsourced call center.
 - **Enterprise Legacy:** Decomposed massive (~330k LOC, ~500+ DB tables) distributed monoliths using Debezium CDC and Anti-Corruption Layers.
